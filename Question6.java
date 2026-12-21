@@ -1,6 +1,8 @@
+
 import java.util.Scanner;
 
 public class Question6 {
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -15,24 +17,17 @@ public class Question6 {
             double root1 = (-b + Math.sqrt(d)) / (2 * a);
             double root2 = (-b - Math.sqrt(d)) / (2 * a);
 
-            System.out.println("Discriminant: " + 
-                String.format("%.2f", d) + " | Nature: Two Real Roots");
+            System.out.printf("Discriminant: %.2f | Nature: Two Real Roots%n", d);
 
-            System.out.println("Root 1: " + 
-                String.format("%.2f", root1) + " | Root 2: " + 
-                String.format("%.2f", root2));
-        }
-        else if (d == 0) {
+            System.out.printf("Root 1: %.2f | Root 2: %.2f%n", root1, root2);
+        } else if (d == 0) {
             double root = -b / (2 * a);
 
-            System.out.println("Discriminant: " + 
-                String.format("%.2f", d) + " | Nature: One Repeated Real Root");
+            System.out.printf("Discriminant: %.2f | Nature: One Repeated Real Root%n", d);
 
-            System.out.println("Root: " + String.format("%.2f", root));
-        }
-        else {
-            System.out.println("Discriminant: " + 
-                String.format("%.2f", d) + " | Nature: Complex (No Real Roots)");
+            System.out.printf("Root: %.2f%n", root);
+        } else {
+            System.out.printf("Discriminant: %.2f | Nature: Complex (No Real Roots)%n", d);
         }
 
         sc.close();
