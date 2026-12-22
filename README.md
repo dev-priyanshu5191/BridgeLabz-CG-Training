@@ -20,6 +20,14 @@ This repository contains my day-wise Java programming practice, focusing on prob
 
 ## Day3 :- 
 
+9. Smart Thermostat Seasonal Energy Mode Selector
+10. Combined Access Rights Checker (View, Edit, Delete)
+11. University Ending Score & Honors Standing Converter
+12. Water Supply Meter Tiered Commercial Bill
+
+## Day4 :-
+
+
 
 ---
 
