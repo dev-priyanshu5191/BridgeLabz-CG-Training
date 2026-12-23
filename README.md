@@ -27,6 +27,9 @@ This repository contains my day-wise Java programming practice, focusing on prob
 
 ## Day4 :-
 
+13. Exact Change Coin & Note Minimum Breakdown
+14. Train Arrival 24-Hour Time Addition With Day Wrap
+15. Parcel Delivery Priority Lane Score Assigner
 
 
 ---
